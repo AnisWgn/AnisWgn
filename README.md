@@ -28,17 +28,6 @@ Je code des trucs, parfois ça marche, parfois ça explose. En ce moment je cons
   <img src="https://skillicons.dev/icons?i=git" alt="Git" width="56" height="56" />
 </p>
 
----
-
-## 📂 Projets
-
-| Projet | Description |
-|--------|-------------|
-| [MainPage](https://github.com/AnisWgn/MainPage) | Page d'accueil avec liens vers mes projets |
-| [IkrA-Mobil](https://github.com/AnisWgn/IkrA-Mobil) | Application mobile (prières, carte, IA) |
-| [SudoBoard](https://github.com/AnisWgn/SudoBoard) | Kanban type Trello avec design Terminal |
-| [SudoConsole](https://github.com/AnisWgn/SudoConsole) | Centre de commande pour développeurs |
-| [Booking](https://github.com/AnisWgn) | Marketplace d'hébergements (Symfony) |
 
 ---
 
