@@ -1,6 +1,6 @@
 # Salut, je suis Anis 👋
 
-**Étudiant BTS SIO — 2ème année** | Développeur en construction
+**Étudiant — 3ème année** | Développeur en construction
 
 Je code des trucs, parfois ça marche, parfois ça explose. En ce moment je construis mon futur de développeur.
 
